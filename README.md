@@ -132,4 +132,4 @@ Publication details and DOI will be added when available.
 
 ## License
 
-MIT Licence
+MIT License
